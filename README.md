@@ -1,6 +1,5 @@
-Only works locally since no https (yet)
+Site for reading in a serial tempeature sensor. Optimal for beer brewing.
 
-Tutorial:
-  1. download
-  2. npm run setup
-  3. npm run build
+Usage:
+  1. to run as a vite dev server: npm run dev
+  2. to build it as a site: npm run build
